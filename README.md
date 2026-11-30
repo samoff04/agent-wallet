@@ -109,3 +109,8 @@ frontend/    Vite + React + TypeScript web app
 abi/         exported ABIs shared by backend and frontend
 docs/        design, interface, deployment and security reports
 ```
+
+## Authors
+
+Vyom Chaturvedi
+Samarth Varshney
